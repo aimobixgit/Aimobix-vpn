@@ -8,9 +8,10 @@ plugins {
 android {
     namespace = "com.v2ray.ang"
     compileSdk = 37
+    buildToolsVersion = "36.1.0"
 
     defaultConfig {
-        applicationId = "com.v2ray.ang"
+        applicationId = "com.aimobix.vpn"
         minSdk = 24
         targetSdk = 37
         versionCode = 760
