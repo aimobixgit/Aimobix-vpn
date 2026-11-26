@@ -575,4 +575,20 @@
     <string name="sub_info_open_page">সাবস্ক্রিপশন তথ্যের পাতা খুলুন</string>
     <string name="sub_info_unlimited">সীমাহীন</string>
 
+    <!-- Home screen -->
+    <string name="home_connect">সংযোগ</string>
+    <string name="home_connected">সংযুক্ত</string>
+    <string name="home_no_server_selected">কোনো সার্ভার নির্বাচিত নয়</string>
+    <string name="home_subtitle">%1$s · %2$s</string>
+    <string name="home_card_my_configs">আমার কনফিগারেশন</string>
+    <string name="home_card_clean_ip">ক্লিন IP</string>
+    <string name="home_coming_soon">শীঘ্রই আসছে</string>
+    <string name="home_nav_home">হোম</string>
+    <string name="home_nav_logs">লগ</string>
+    <string name="home_nav_settings">সেটিংস</string>
+    <string name="home_open_telegram">টেলিগ্রাম চ্যানেল খুলুন</string>
+    <string name="home_open_github">GitHub রিপোজিটরি খুলুন</string>
+    <string name="home_connect_button">VPN সংযোগ বা বিচ্ছিন্ন করুন</string>
+    <string name="home_exit_location">প্রস্থান অবস্থান: %1$s, IP: %2$s</string>
+
 </resources>

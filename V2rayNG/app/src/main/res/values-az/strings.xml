@@ -576,4 +576,20 @@
     <string name="sub_info_traffic" translatable="false">%1$s / %2$s</string>
     <string name="sub_info_unlimited">Limitsiz</string>
 
+    <!-- Home screen -->
+    <string name="home_connect">Qoşul</string>
+    <string name="home_connected">Qoşuldu</string>
+    <string name="home_no_server_selected">Server seçilməyib</string>
+    <string name="home_subtitle">%1$s · %2$s</string>
+    <string name="home_card_my_configs">Konfiqurasiyalarım</string>
+    <string name="home_card_clean_ip">Təmiz IP</string>
+    <string name="home_coming_soon">Tezliklə</string>
+    <string name="home_nav_home">Ana səhifə</string>
+    <string name="home_nav_logs">Jurnallar</string>
+    <string name="home_nav_settings">Parametrlər</string>
+    <string name="home_open_telegram">Telegram kanalını aç</string>
+    <string name="home_open_github">GitHub deposunu aç</string>
+    <string name="home_connect_button">VPN-ə qoşul və ya ayrıl</string>
+    <string name="home_exit_location">Çıxış yeri: %1$s, IP: %2$s</string>
+
 </resources>

@@ -21,18 +21,22 @@ import com.v2ray.ang.handler.AngConfigManager
 import com.v2ray.ang.handler.AppLocaleManager
 import com.v2ray.ang.handler.MmkvManager
 import com.v2ray.ang.handler.SettingsManager
+import com.v2ray.ang.handler.SpeedtestManager
 import com.v2ray.ang.handler.SubscriptionUpdater
+import com.v2ray.ang.ui.home.HomeDataSource
 import com.v2ray.ang.helper.MessageHelper
 import com.v2ray.ang.util.LogUtil
 import com.v2ray.ang.util.Utils
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.receiveAsFlow
+import kotlinx.coroutines.withContext
 import java.util.concurrent.atomic.AtomicBoolean
 
 class MainRepository(
     private val app: AngApplication
-) : MainDataSource {
+) : MainDataSource, HomeDataSource {
 
     private val localizedContext: Context
         get() = AppLocaleManager.localizedContext(app)
@@ -232,4 +236,9 @@ class MainRepository(
     override fun initAssets() {
         SettingsManager.initAssets(app, app.assets)
     }
+
+    override suspend fun fetchExitEndpoint(): SpeedtestManager.RemoteEndpointInfo? =
+        withContext(Dispatchers.IO) {
+            SpeedtestManager.getTraceInfo()
+        }
 }

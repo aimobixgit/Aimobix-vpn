@@ -91,4 +91,40 @@ object SpeedtestManager {
             ipAddress = ip,
         )
     }
+
+    /**
+     * Fetches the exit endpoint through the tunnel via Cloudflare's cdn-cgi/trace endpoint.
+     */
+    fun getTraceInfo(): RemoteEndpointInfo? {
+        val httpPort = SettingsManager.getHttpPort()
+        if (httpPort == 0) return null
+        val content = HttpUtil.getUrlContent(
+            UrlContentRequest(
+                url = AppConfig.IP_TRACE_URL,
+                timeout = 5000,
+                httpPort = httpPort,
+                proxyUsername = SettingsManager.getSocksUsername(),
+                proxyPassword = SettingsManager.getSocksPassword()
+            )
+        ) ?: return null
+        return parseTraceBody(content)
+    }
+}
+
+internal fun parseTraceBody(body: String): SpeedtestManager.RemoteEndpointInfo? {
+    var ip: String? = null
+    var loc: String? = null
+    body.lineSequence().forEach { line ->
+        val separator = line.indexOf('=')
+        if (separator <= 0) return@forEach
+        when (line.take(separator)) {
+            "ip" -> ip = line.substring(separator + 1).trim()
+            "loc" -> loc = line.substring(separator + 1).trim()
+        }
+    }
+    if (ip.isNullOrBlank() && loc.isNullOrBlank()) return null
+    return SpeedtestManager.RemoteEndpointInfo(
+        country = loc?.takeIf { it.isNotBlank() },
+        ipAddress = ip?.takeIf { it.isNotBlank() }
+    )
 }

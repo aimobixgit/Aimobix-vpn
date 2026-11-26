@@ -575,4 +575,20 @@
     <string name="sub_info_open_page">باز کردن صفحه اطلاعات اشتراک</string>
     <string name="sub_info_unlimited">نامحدود</string>
 
+    <!-- Home screen -->
+    <string name="home_connect">اتصال</string>
+    <string name="home_connected">متصل</string>
+    <string name="home_no_server_selected">هیچ سروری انتخاب نشده است</string>
+    <string name="home_subtitle">%1$s · %2$s</string>
+    <string name="home_card_my_configs">پیکربندی‌های من</string>
+    <string name="home_card_clean_ip">IP تمیز</string>
+    <string name="home_coming_soon">به‌زودی</string>
+    <string name="home_nav_home">خانه</string>
+    <string name="home_nav_logs">گزارش‌ها</string>
+    <string name="home_nav_settings">تنظیمات</string>
+    <string name="home_open_telegram">باز کردن کانال تلگرام</string>
+    <string name="home_open_github">باز کردن مخزن گیت‌هاب</string>
+    <string name="home_connect_button">اتصال یا قطع اتصال VPN</string>
+    <string name="home_exit_location">موقعیت خروج: %1$s، IP: %2$s</string>
+
 </resources>

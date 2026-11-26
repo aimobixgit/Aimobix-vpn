@@ -579,4 +579,20 @@
     <string name="sub_info_open_page">Открыть страницу подписки</string>
     <string name="sub_info_unlimited">Без ограничений</string>
 
+    <!-- Home screen -->
+    <string name="home_connect">Подключить</string>
+    <string name="home_connected">Подключено</string>
+    <string name="home_no_server_selected">Сервер не выбран</string>
+    <string name="home_subtitle">%1$s · %2$s</string>
+    <string name="home_card_my_configs">Мои конфигурации</string>
+    <string name="home_card_clean_ip">Чистый IP</string>
+    <string name="home_coming_soon">Скоро будет доступно</string>
+    <string name="home_nav_home">Главная</string>
+    <string name="home_nav_logs">Журналы</string>
+    <string name="home_nav_settings">Настройки</string>
+    <string name="home_open_telegram">Открыть канал Telegram</string>
+    <string name="home_open_github">Открыть репозиторий GitHub</string>
+    <string name="home_connect_button">Подключить или отключить VPN</string>
+    <string name="home_exit_location">Страна выхода: %1$s, IP: %2$s</string>
+
 </resources>

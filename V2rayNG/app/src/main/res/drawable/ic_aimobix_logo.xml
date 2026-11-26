@@ -1,0 +1,86 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Soft glow behind the letter strokes -->
+    <path
+        android:pathData="M12.2,3.6 L6.2,20.6"
+        android:strokeColor="#2EFF8C00"
+        android:strokeWidth="6"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M12.2,3.6 L17.8,20.6"
+        android:strokeColor="#2EFF8C00"
+        android:strokeWidth="6"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M8.2,14.8 C13.5,13.6 18.3,15.4 21.8,19.6"
+        android:strokeColor="#2EFF8C00"
+        android:strokeWidth="6"
+        android:strokeLineCap="round" />
+
+    <!-- Letter A: the crossbar is a swoosh curving out to the bottom right -->
+    <path
+        android:pathData="M12.2,3.6 L6.2,20.6"
+        android:strokeWidth="3.4"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="21.8"
+                android:endY="20.6"
+                android:startX="6.2"
+                android:startY="3.6"
+                android:type="linear">
+                <item
+                    android:color="#FFFFB347"
+                    android:offset="0" />
+                <item
+                    android:color="#FFFF6A00"
+                    android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M12.2,3.6 L17.8,20.6"
+        android:strokeWidth="3.4"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="21.8"
+                android:endY="20.6"
+                android:startX="6.2"
+                android:startY="3.6"
+                android:type="linear">
+                <item
+                    android:color="#FFFFB347"
+                    android:offset="0" />
+                <item
+                    android:color="#FFFF6A00"
+                    android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M8.2,14.8 C13.5,13.6 18.3,15.4 21.8,19.6"
+        android:strokeWidth="3.4"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="21.8"
+                android:endY="20.6"
+                android:startX="6.2"
+                android:startY="3.6"
+                android:type="linear">
+                <item
+                    android:color="#FFFFB347"
+                    android:offset="0" />
+                <item
+                    android:color="#FFFF6A00"
+                    android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

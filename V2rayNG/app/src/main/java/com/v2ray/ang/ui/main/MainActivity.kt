@@ -101,7 +101,8 @@ class MainActivity : HelperBaseComponentActivity() {
 
     @Composable
     override fun ScreenContent() {
-        BackHandler { moveTaskToBack(false) }
+        // When stacked on HomeActivity, finish to return to it; only the task root backgrounds the app.
+        BackHandler { if (isTaskRoot) moveTaskToBack(false) else finish() }
         MainScreen(
             mainViewModel = mainViewModel,
             onAction = { action ->

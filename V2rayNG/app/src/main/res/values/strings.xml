@@ -576,4 +576,24 @@
     <string name="sub_info_traffic" translatable="false">%1$s / %2$s</string>
     <string name="sub_info_unlimited">Unlimited</string>
 
+    <!-- Home screen -->
+    <string name="home_title_aimobix" translatable="false">Aimobix</string>
+    <string name="home_title_vpn" translatable="false">VPN</string>
+    <string name="home_connect">Connect</string>
+    <string name="home_connected">Connected</string>
+    <string name="home_no_server_selected">No server selected</string>
+    <string name="home_subtitle">%1$s · %2$s</string>
+    <string name="home_card_my_configs">My Configs</string>
+    <string name="home_card_foxy_vpn" translatable="false">Foxy VPN</string>
+    <string name="home_card_lantern" translatable="false">Lantern</string>
+    <string name="home_card_clean_ip">Clean IP</string>
+    <string name="home_coming_soon">Coming soon</string>
+    <string name="home_nav_home">Home</string>
+    <string name="home_nav_logs">Logs</string>
+    <string name="home_nav_settings">Settings</string>
+    <string name="home_open_telegram">Open Telegram channel</string>
+    <string name="home_open_github">Open GitHub repository</string>
+    <string name="home_connect_button">Connect or disconnect VPN</string>
+    <string name="home_exit_location">Exit location: %1$s, IP: %2$s</string>
+
 </resources>

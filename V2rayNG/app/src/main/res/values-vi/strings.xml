@@ -573,4 +573,20 @@
     <string name="sub_info_open_page">Mở trang thông tin đăng ký</string>
     <string name="sub_info_unlimited">Không giới hạn</string>
 
+    <!-- Home screen -->
+    <string name="home_connect">Kết nối</string>
+    <string name="home_connected">Đã kết nối</string>
+    <string name="home_no_server_selected">Chưa chọn máy chủ</string>
+    <string name="home_subtitle">%1$s · %2$s</string>
+    <string name="home_card_my_configs">Cấu hình của tôi</string>
+    <string name="home_card_clean_ip">IP sạch</string>
+    <string name="home_coming_soon">Sắp ra mắt</string>
+    <string name="home_nav_home">Trang chủ</string>
+    <string name="home_nav_logs">Nhật ký</string>
+    <string name="home_nav_settings">Cài đặt</string>
+    <string name="home_open_telegram">Mở kênh Telegram</string>
+    <string name="home_open_github">Mở kho lưu trữ GitHub</string>
+    <string name="home_connect_button">Kết nối hoặc ngắt kết nối VPN</string>
+    <string name="home_exit_location">Vị trí thoát: %1$s, IP: %2$s</string>
+
 </resources>
